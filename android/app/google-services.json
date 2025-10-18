@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "115983404843",
+    "project_id": "tracklocation-7978f",
+    "storage_bucket": "tracklocation-7978f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115983404843:android:b41b5cfce2d7dfaec6bf6e",
+        "android_client_info": {
+          "package_name": "com.tracklocation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDopXHjiRXmqDLo4RkbZFP2fh10RUXl9Nc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
